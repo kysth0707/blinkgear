@@ -1,5 +1,8 @@
 # 눈깜빡기어 문제점 및 수식 유도
 
+# 설명 영상 바로가기
+# https://www.youtube.com/watch?v=kknmdG3ZEQg
+
 원본 영상 https://www.youtube.com/watch?v=rcQaI6FX6tM
 
 # 링크
